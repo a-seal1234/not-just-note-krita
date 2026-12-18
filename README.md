@@ -68,7 +68,7 @@ supported. Large notebooks can use substantial memory, so keep a backup of impor
 
 There is no public installable release yet. When the first release is ready, its signed
 APK and installation notes will be published on the
-[GitHub Releases page](https://github.com/pongkhunwuttijarat-droid/not-just-note/releases).
+[GitHub Releases page](https://github.com/a-seal1234/not-just-note-krita/releases).
 
 The release notes will identify the source revision, Android ABI, package ID, signing
 status, and upgrade considerations. Builds signed for direct distribution can only be
@@ -76,8 +76,13 @@ updated by a build signed with the same release key.
 
 ## Source and upstream
 
-The active product work is on the [`pen-pdf` branch](https://github.com/pongkhunwuttijarat-droid/not-just-note/tree/pen-pdf).
-This project is based on [Krita](https://krita.org/), whose source is maintained by the
+The active product work is on the [`pen-pdf` branch](https://github.com/a-seal1234/not-just-note-krita/tree/pen-pdf)
+of [`a-seal1234/not-just-note-krita`](https://github.com/a-seal1234/not-just-note-krita) —
+the Krita-fork sibling of the Not Just Note family (hub:
+[`not-just-note-main`](https://github.com/a-seal1234/not-just-note-main), painting app:
+[`not-just-note-ink`](https://github.com/a-seal1234/not-just-note-ink)). `pen-pdf` carries
+the fork-specific Android, stylus, workspace, and PDF notebook changes on top of Krita.
+This project is based on [Krita](https://krita.org), whose source is maintained by the
 [Krita community on KDE Invent](https://invent.kde.org/graphics/krita). This repository
 contains fork-specific Android, stylus, workspace, and PDF notebook changes.
 
